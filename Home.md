@@ -1,1 +1,1 @@
-Welcome to the p5-page wiki!
+**p5-page**项目包括基于[p5js](https://p5js.org)开发的WebGL页面渲染引擎、基于PSD.js开发的自动切图脚本、基于TexturePacker的拼图工具构成的一套前端框架。通过p5-page，开发者可以快速实现从设计稿（PSD）到页面搭建的流程，从而能更关注逻辑代码的开发，减少切图、适配等重复性工作。
